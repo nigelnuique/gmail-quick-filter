@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Quick Filter",
+  "version": "1.0",
+  "description": "Create Gmail filters from selected emails with one click",
+  "permissions": ["activeTab"],
+  "host_permissions": ["https://mail.google.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "commands": {
+    "create-filter": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+F",
+        "mac": "Command+Shift+F"
+      },
+      "description": "Create filter from current email"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "48": "icon.png"
+  }
+}

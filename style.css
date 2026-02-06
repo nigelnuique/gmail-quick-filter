@@ -1,0 +1,56 @@
+#gqf-btn {
+  position: fixed;
+  bottom: 80px;
+  right: 24px;
+  z-index: 9999;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  background: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#gqf-btn:hover {
+  background: #1557b0;
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.gqf-toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-100px);
+  z-index: 10000;
+  padding: 12px 24px;
+  background: #323232;
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Google Sans', Roboto, Arial, sans-serif;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+  max-width: 400px;
+  text-align: center;
+}
+
+.gqf-toast.gqf-show {
+  transform: translateX(-50%) translateY(0);
+}
+
+.gqf-toast-error {
+  background: #d93025;
+}
+
+.gqf-toast-success {
+  background: #1e8e3e;
+}
